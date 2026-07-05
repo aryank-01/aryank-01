@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm ARYAN KUMAR</h1>
+<h1 align="center">ARYAN KUMAR</h1>
 <h3 align="center">ᴘᴀꜱꜱɪᴏɴᴀᴛᴇ ᴀʙᴏᴜᴛ ʙᴜɪʟᴅɪɴɢ ꜱᴏʟᴜᴛɪᴏɴꜱ ᴡɪᴛʜ ᴛᴇᴄʜɴᴏʟᴏɢʏ.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aryank-01&label=Profile%20views&color=0e75b6&style=flat" alt="aryank-01" /> </p>
