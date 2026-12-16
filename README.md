@@ -5,12 +5,13 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aryank-01" alt="aryank-01" /></a> </p>
 
-- Experienced with Frontend and Backend Web Development.
-- Currently practicing Data Structures & Algorithms.
+Experienced with Frontend and Backend Web Development.
+Currently practicing Data Structures & Algorithms.
 
 🚀 What I'm Working On :
 - Building interactive and animated websites.
 - Developing AI-powered applications.
+
 
 LANGUAGES:
 C | C++ | Java | JavaScript | HTML | CSS
@@ -25,6 +26,7 @@ Node.js | Express.js | REST APIs
 <p align="left">
 <a href="https://linkedin.com/in/aryan-kumar-a70226397" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aryan-kumar-a70226397" height="30" width="40" /></a>
 </p>
+
 
 
 <h3 align="left">Languages and Tools:</h3>
