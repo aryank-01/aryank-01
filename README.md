@@ -5,8 +5,8 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aryank-01" alt="aryank-01" /></a> </p>
 <b><h2>ABOUT ME: </h2></b>
-Experienced with Frontend and Backend Web Development.
-🎯Currently practicing Data Structures & Algorithms.
+<h5>Experienced with Frontend and Backend Web Development.
+🎯Currently practicing Data Structures & Algorithms.</h5>
 <br>
 <br>
 🚀 <b>What I'm Working On :</b><br>
