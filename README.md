@@ -5,17 +5,22 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aryank-01" alt="aryank-01" /></a> </p>
 
--  Currently learning and practicing Data Structures & Algorithms
--  Languages :
+- Experienced with Frontend and Backend Web Development.
+- Currently practicing Data Structures & Algorithms.
 
+🚀 What I'm Working On :
+- Building interactive and animated websites.
+- Developing AI-powered applications.
+- Improving my problem-solving skills through DSA.
+- Exploring new technologies and building real-world projects.
+
+LANGUAGES:
 C | C++ | Java | JavaScript | HTML | CSS
 
-Frontend Development
-
+Frontend Development:
 HTML | CSS | JavaScript | React.js
 
-Backend Development
-
+Backend Development:
 Node.js | Express.js | REST APIs
 
 <h3 align="left">Connect with me:</h3>
