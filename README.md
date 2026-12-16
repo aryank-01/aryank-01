@@ -1,12 +1,13 @@
 <h1 align="center">ARYAN KUMAR</h1>
-<h3 align="center">ᴘᴀꜱꜱɪᴏɴᴀᴛᴇ ᴀʙᴏᴜᴛ ʙᴜɪʟᴅɪɴɢ ꜱᴏʟᴜᴛɪᴏɴꜱ ᴡɪᴛʜ ᴛᴇᴄʜɴᴏʟᴏɢʏ.</h3>
+<h3 align="center"𝙋𝘼𝙎𝙎𝙄𝙊𝙉𝘼𝙏𝙀 𝘼𝘽𝙊𝙐𝙏 𝘽𝙐𝙄𝙇𝘿𝙄𝙉𝙂 𝙎𝙊𝙇𝙐𝙏𝙄𝙊𝙉𝙎 𝙒𝙄𝙏𝙃 𝙏𝙀𝘾𝙃𝙉𝙊𝙇𝙊𝙂𝙔</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aryank-01&label=Profile%20views&color=0e75b6&style=flat" alt="aryank-01" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aryank-01" alt="aryank-01" /></a> </p>
 <b><h2>ABOUT ME: </h2></b>
-<h5>Experienced with Frontend and Backend Web Development.
-🎯Currently practicing Data Structures & Algorithms.</h5>
+<h4>​🇪​​🇽​​🇵​​🇪​​🇷​​🇮​​🇪​​🇳​​🇨​​🇪​​🇩​ ​🇼​​🇮​​🇹​​🇭​ ​🇫​​🇷​​🇴​​🇳​​🇹​​🇪​​🇳​​🇩​ ​🇦​​🇳​​🇩​ ​🇧​​🇦​​🇨​​🇰​​🇪​​🇳​​🇩​ ​🇼​​🇪​​🇧​ ​🇩​​🇪​​🇻​​🇪​​🇱​​🇴​​🇵​​🇲​​🇪​​🇳​​🇹​.
+🎯​🇨​​🇺​​🇷​​🇷​​🇪​​🇳​​🇹​​🇱​​🇾​ ​🇵​​🇷​​🇦​​🇨​​🇹​​🇮​​🇨​​🇮​​🇳​​🇬​ ​🇩​​🇦​​🇹​​🇦​ ​🇸​​🇹​​🇷​​🇺​​🇨​​🇹​​🇺​​🇷​​🇪​​🇸​ & ​🇦​​🇱​​🇬​​🇴​​🇷​​🇮​​🇹​​🇭​​🇲​​🇸​.
+</h4>
 <br>
 🚀 <b>What I'm Working On :</b><br>
 - Building interactive and animated websites.<br>
