@@ -10,9 +10,10 @@ Experienced with Frontend and Backend Web Development.
 <br>
 <br>
 🚀 <b>What I'm Working On :</b><br>
-- Building interactive and animated websites.
+- Building interactive and animated websites.<br>
 - Developing AI-powered applications.
-
+<br>
+<br>
 
 LANGUAGES:
 C | C++ | Java | JavaScript | HTML | CSS
