@@ -9,7 +9,7 @@ Experienced with Frontend and Backend Web Development.
 🎯Currently practicing Data Structures & Algorithms.
 <br>
 <br>
-🚀 What I'm Working On :
+🚀 <b>What I'm Working On :</b><br>
 - Building interactive and animated websites.
 - Developing AI-powered applications.
 
