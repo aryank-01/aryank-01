@@ -8,7 +8,6 @@
 <h5>Experienced with Frontend and Backend Web Development.
 🎯Currently practicing Data Structures & Algorithms.</h5>
 <br>
-<br>
 🚀 <b>What I'm Working On :</b><br>
 - Building interactive and animated websites.<br>
 - Developing AI-powered applications.
